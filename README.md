@@ -2,4 +2,4 @@
 This automated communication system is developed using Python. The project file contains a python script (main.py). Talking about this chatbot, it allows the user to make them order the various types of bakery items of their own choices or the orders from the system’s random choices. At last, this chatbot shows you all your ordered items and finishes. Also, this is a simple cmd-based project which is easy to understand and use.
 The chatbot is designed to provide a personalized and efficient interaction, offering a range of functionalities such as product information. The system incorporates a user-friendly interface, allowing customers to seamlessly browse through the bakery's menu, receive suggestions.
 Furthermore, the chatbot plays a pivotal role in addressing customer queries, handling frequently asked questions, and providing real-time support. This not only reduces the workload on customer service staff but also ensures a prompt and accurate response to customer inquiries.
-1
+
